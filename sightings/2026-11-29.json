@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+    "where": "CNBC",
+    "dateSeen": "2026-11-29",
+    "claimId": "sap-job-cuts-ai-restructuring",
+    "claim": "AI restructuring is causing large job cuts at SAP.",
+    "notes": "published 2026-11-27 (page date read via WebFetch). Reports a Bloomberg story citing people familiar with the matter. SAP has not confirmed the cuts and says no final decisions have been made. Reported plan, not a confirmed measurement."
+  },
+  {
+    "headline": "Study reveals data centers' long-distance damage to air quality",
+    "outlet": "EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/1153067",
+    "where": "EurekAlert",
+    "dateSeen": "2026-11-29",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-11-23 (press release date read via WebFetch). Press release for the same MIT-led study logged 2026-11-26 from MIT News (published 2026-11-19). Model estimate, not a measurement; figures are for 2023. Study authors are university researchers; no outside interest noted."
+  },
+  {
+    "headline": "King George County data center fight turns into a battle over water",
+    "outlet": "WJLA",
+    "url": "https://www.wjla.com/news/local/king-george-county-data-center-fight-turns-into-a-battle-over-water",
+    "where": "WJLA",
+    "dateSeen": "2026-11-29",
+    "claimId": "data-center-water-strain-king-george",
+    "claim": "Data centers are draining water supplies that nearby residents depend on.",
+    "notes": "published 2026-11-23 (page date read via WebFetch). Concern about a planned Amazon data center with a state permit for up to 6.6 million gallons a day from the Rappahannock River; not a realized harm. Conservation groups quoted as opposed. Residents rely on private wells and the aquifer is reported declining."
+  }
+]
