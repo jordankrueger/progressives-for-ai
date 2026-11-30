@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "Sierra Club report says data center boom threatens 15 years of US climate progress",
+    "outlet": "NJTODAY.NEWS",
+    "url": "https://njtoday.news/2026/11/19/sierra-club-report-says-data-center-boom-threatens-15-years-of-us-climate-progress/",
+    "where": "NJTODAY.NEWS",
+    "dateSeen": "2026-11-30",
+    "claimId": "data-centers-gas-plants-climate-setback",
+    "claim": "Gas-powered data centers could cancel out about 15 years of U.S. emissions progress and worsen local air pollution.",
+    "notes": "published 2026-11-19 (page date read via WebFetch). Local outlet carrying the Sierra Club's own report, 'Artificial Intelligence, Real Pollution' (advocacy group, an interested party); the article says it is based on the Sierra Club's information. Projections, not measured emissions. Same report as the Gloucester City News row logged 2026-11-25."
+  },
+  {
+    "headline": "Pollution From AI Data Centers Linked to Hundreds of Premature Deaths Across the US, Study Finds",
+    "outlet": "Truthout",
+    "url": "https://truthout.org/articles/ai-data-centers-linked-to-hundreds-of-premature-deaths-across-us-study-finds",
+    "where": "Truthout",
+    "dateSeen": "2026-11-30",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-11-25 (page date read via WebFetch). Covers the MIT-led study (Environmental Research Letters, published 2026-11-19; same study as the MIT News and EurekAlert rows). Model estimate of about 650 premature deaths in 2023, not a measurement. Study authors are university researchers; no outside interest noted."
+  }
+]
