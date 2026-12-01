@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "Will AI make us stupid? Some studies already point to declining cognition",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/11/30/will-ai-make-us-stupid-some-studies-already-point-to-declining-cognition",
+    "where": "Al Jazeera",
+    "dateSeen": "2026-12-01",
+    "claimId": "ai-weakening-independent-thinking",
+    "claim": "Heavy reliance on AI is weakening people's thinking, including originality and critical reasoning.",
+    "notes": "published 2026-11-30 (page date read via WebFetch). News feature by Al Jazeera English drawing on interviews with researchers. Cites a Georgetown essay study (not peer-reviewed), an MIT 2025 study, a McGraw Hill/UC Irvine study (no journal named), and a Lancet colonoscopy study. Mostly small or correlational studies; the article says effects depend on how people use AI. Not a measurement of cause."
+  },
+  {
+    "headline": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+    "outlet": "JAMA Network Open",
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857148",
+    "where": "JAMA Network Open",
+    "dateSeen": "2026-12-01",
+    "claimId": "ai-chatbots-worsen-young-adults-mental-health",
+    "claim": "Using AI chatbots for mental health support is linked to worse depression and anxiety symptoms in young adults.",
+    "notes": "published online 2026-11-30 (page read via WebFetch). Peer-reviewed journal survey of 1,500 US adults aged 18-24 (online panel, May-June 2026). Cross-sectional: shows an association, not cause, and reverse causation is possible. Funded by internal Rutgers institute funds; no conflicts reported."
+  },
+  {
+    "headline": "AI use for mental health linked to more symptoms - study",
+    "outlet": "RTE",
+    "url": "https://www.rte.ie/news/health/2026/1130/1601153-ai-mental-health/",
+    "where": "RTE",
+    "dateSeen": "2026-12-01",
+    "claimId": "ai-chatbots-worsen-young-adults-mental-health",
+    "claim": "Using AI chatbots for mental health support is linked to worse depression and anxiety symptoms in young adults.",
+    "notes": "published 2026-11-30 (page read via WebFetch; the page shows an 'Updated' stamp of 30 Nov, and the JAMA Network Open study it reports was published online that day). News report on the JAMA study above, not independent analysis."
+  }
+]
