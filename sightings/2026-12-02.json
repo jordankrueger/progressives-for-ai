@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "Study reveals data centers' long-distance damage to air quality",
+    "outlet": "Cult of Mac",
+    "url": "https://www.yahoo.com/news/science/articles/ai-data-centers-polluting-air-212219764.html",
+    "where": "Yahoo",
+    "dateSeen": "2026-12-02",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-11-22 (page date read via WebFetch; Yahoo-hosted copy of a Cult of Mac article). Reports the MIT-led study in Environmental Research Letters (published 2026-11-19), about 650 premature deaths in 2023. Model estimate, not a measurement. Same study as the MIT News, EurekAlert and Truthout rows."
+  },
+  {
+    "headline": "Anthropic study finds AI is slowing hiring at companies",
+    "outlet": "Beri",
+    "url": "https://www.beri.net/article/anthropic-working-with-ai-study-58-companies-hiring-freeze-offshore-contractor-cuts-few-layoffs-2027-headcount-plan",
+    "where": "Beri",
+    "dateSeen": "2026-12-02",
+    "claimId": "ai-slowing-hiring-across-firms",
+    "claim": "AI is causing companies to hire less, with only two of 58 firms reporting that AI fully eliminated a job.",
+    "notes": "published 2026-11-24 (page date read via WebFetch); the Anthropic 'Working with AI' report was published 2026-11-23. Study by Anthropic's own institute, so an interested party (the AI developer). Qualitative: 66 interviews at 58 US companies, all Anthropic customers, not a representative sample. About two-thirds reported hiring less because of AI."
+  }
+]
