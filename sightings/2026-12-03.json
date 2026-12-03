@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "Power bills could spike if data centre surge outstrips new energy supply, report says",
+    "outlet": "ABC News",
+    "url": "https://abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
+    "where": "ABC News",
+    "dateSeen": "2026-12-03",
+    "claimId": "data-centres-raise-household-power-bills",
+    "claim": "Data centre electricity demand could push household and business power bills up by several hundred dollars a year by 2030.",
+    "notes": "published 2026-12-03 (page date read via WebFetch). Forecast, not a measurement: scenario modelling by Oxford Economics Australia, commissioned by the Carbon Zero Initiative, a clean energy advocacy group (interested party). Higher-end data centre demand case."
+  },
+  {
+    "headline": "'CLIMATE HARM': Citizens Action Coalition warns of environmental impact from data center build-out in Indiana",
+    "outlet": "Indiana Citizen",
+    "url": "https://indianacitizen.org/climate-harm-citizens-action-coalition-warns-of-environmental-impact-from-data-center-build-out-in-indiana/",
+    "where": "Indiana Citizen",
+    "dateSeen": "2026-12-03",
+    "claimId": "indiana-data-centers-emissions-projection",
+    "claim": "Eleven AI-focused data centers in Indiana could add as much as 71 million metric tons of CO2 a year by 2032 through fossil-fuel power.",
+    "notes": "published 2026-12-02 (page date read via WebFetch). Projection, not a measurement. Figures from a report by the Citizens Action Coalition, an Indiana advocacy group (interested party). The article does not label the group as an advocate."
+  }
+]
