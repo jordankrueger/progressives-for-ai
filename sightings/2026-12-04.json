@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "Data centers damage air quality long-distance, study reveals",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-11-centers-air-quality-distance-reveals.html",
+    "where": "Phys.org",
+    "dateSeen": "2026-12-04",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-11-20 (page date read via WebFetch). Republished from MIT News (Adam Zewe); same MIT-led study in Environmental Research Letters (published 2026-11-19) as the MIT News, EurekAlert, Truthout, Cult of Mac and Yahoo rows. About 650 premature deaths in 2023. Model estimate, not a measurement."
+  },
+  {
+    "headline": "MIT study links data centers' power demand to 650 premature deaths in the US",
+    "outlet": "Interesting Engineering",
+    "url": "https://www.yahoo.com/news/science/articles/mit-study-links-data-centers-161000237.html",
+    "where": "Yahoo",
+    "dateSeen": "2026-12-04",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-11-22 (Yahoo timestamp, page read via WebFetch); Yahoo-hosted copy, outlet branding suggests Interesting Engineering. Same MIT-led study (published 2026-11-19) as the other data-centers-air-pollution-deaths rows. Model estimate with 95% range 559 to 740, which the article calls 'a modeled estimate, not a count of deaths'."
+  }
+]
