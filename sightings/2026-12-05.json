@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "US Appeals Court Reopens News Outlets' Copyright Suit Against OpenAI",
+    "outlet": "TheWrap",
+    "url": "https://urgent.news/2026/12/05/us-appeals-court-reopens-news-outlets-copyright-suit-against-openai",
+    "where": "urgent.news",
+    "dateSeen": "2026-12-05",
+    "claimId": "ai-copyright-news-publishers-openai",
+    "claim": "OpenAI copied news outlets' articles to train its models after stripping attribution such as titles, authors and copyright owners.",
+    "notes": "published 2026-12-05 (TheWrap listing, page read via WebFetch); urgent.news rewrite of a TheWrap story. Plaintiffs' allegations. The appeals court restored the suit's standing; it did not decide liability or fair use."
+  },
+  {
+    "headline": "Goldman Sachs links 208,000 job cuts to AI since 2023, including 1,200 in October",
+    "outlet": "People Matters",
+    "url": "https://www.peoplematters.in/news/ai-and-emerging-tech/goldman-sachs-links-208000-job-cuts-to-ai-since-2023-including-1200-in-october-53740",
+    "where": "People Matters",
+    "dateSeen": "2026-12-05",
+    "claimId": "ai-layoffs-208000-goldman",
+    "claim": "AI is behind about 208,000 US corporate job cuts between May 2023 and October 2026.",
+    "notes": "published 2026-12-04 (page read via WebFetch). Goldman Sachs's own attribution estimate, not an official count, per the article. Interested party: a bank's own tally of layoffs it links to AI."
+  },
+  {
+    "headline": "AI a major factor in job cuts at just 1% of adopting employers, OECD finds",
+    "outlet": "HRM Asia",
+    "url": "https://hrmasia.com/ai-a-major-factor-in-job-cuts-at-just-1-of-adopting-employers-oecd-finds/",
+    "where": "HRM Asia",
+    "dateSeen": "2026-12-05",
+    "claimId": "ai-hurting-young-job-seekers",
+    "claim": "AI is making it harder for young workers to start white-collar careers.",
+    "notes": "published 2026-12-02 (page read via WebFetch); OECD survey released 2026-12-01 (more than 8,000 employers, 13 countries). Headline finding is that AI was a major factor in cuts at about 1% of adopting employers. Harm point: among employers who tied cuts to AI, 47% said early-career staff were hit harder (9% said the reverse). Government body survey, not an interested party."
+  }
+]
