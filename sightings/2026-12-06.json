@@ -1,0 +1,62 @@
+[
+  {
+    "headline": "Harvard study: Data center climate emissions are worse than previously thought",
+    "outlet": "WBUR",
+    "url": "https://www.wbur.org/news/2026/11/23/harvard-study-data-centers-climate-emissions-energy",
+    "where": "WBUR",
+    "dateSeen": "2026-12-06",
+    "claimId": "data-centers-carbon-emissions-us",
+    "claim": "US hyperscale data centers emit up to 31 million metric tons of CO2 a year, roughly Denmark's annual emissions.",
+    "notes": "published 2026-11-23; Harvard Data Science Initiative study of 403 large facilities; estimates said to be about 3x earlier studies; article does not name the journal; study applies regional grid mix to all electricity use, which may undercount on-site gas generation"
+  },
+  {
+    "headline": "AI-related job cuts resurge in November",
+    "outlet": "CFO Dive",
+    "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+    "where": "CFO Dive",
+    "dateSeen": "2026-12-06",
+    "claimId": "ai-blamed-layoffs-challenger-november",
+    "claim": "AI-linked layoffs rose to about 21,000 in November 2026, about 28% of US job cuts that month.",
+    "notes": "published 2026-12-03; figures from Challenger, Gray & Christmas, which tallies employers' stated reasons; cuts are attributed to AI by employers, and economists (Glassdoor, Stanford policy brief) caution that such attributions may be overstated"
+  },
+  {
+    "headline": "Double-edged sword: AI chatbots can make mental health worse",
+    "outlet": "1News",
+    "url": "https://www.1news.co.nz/2026/12/06/double-edged-sword-ai-chatbots-can-make-mental-health-worse/",
+    "where": "1News",
+    "dateSeen": "2026-12-06",
+    "claimId": "ai-chatbots-worsen-young-adults-mental-health",
+    "claim": "Young adults who used chatbots for mental health support reported more depressive and anxiety symptoms.",
+    "notes": "published 2026-12-06; reports the Rutgers survey in JAMA Network Open (1,500+ people aged 18-24); correlational, article notes it cannot show whether chatbot use causes distress"
+  },
+  {
+    "headline": "MIT scientists reveal the hidden death toll of America's data centers",
+    "outlet": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+    "where": "ScienceDaily",
+    "dateSeen": "2026-12-06",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Air pollution from US data center electricity was associated with about 650 premature deaths in 2023.",
+    "notes": "published 2026-12-05 per page (URL slug suggests 2026-11-30); MIT study in Environmental Research Letters; modeled estimate, not a confirmed count; the authors say it does not mean every AI request causes a measurable health effect"
+  },
+  {
+    "headline": "OpenAI loses appeals court victory: Copyright lawsuit by news publishers is revived",
+    "outlet": "Business Upturn",
+    "url": "https://businessupturn.com/usa/business/openai-loses-appeals-court-victory-copyright-lawsuit-by-news-publishers-is-revived/",
+    "where": "Business Upturn",
+    "dateSeen": "2026-12-06",
+    "claimId": "ai-copyright-news-publishers-openai",
+    "claim": "News publishers' copyright claims against OpenAI were revived on appeal over removal of copyright management information.",
+    "notes": "published 2026-12-04; Second Circuit split 2-1; court found standing, did not decide infringement or liability; plaintiffs are Raw Story Media and AlterNet Media"
+  },
+  {
+    "headline": "Goldman ties 208,000 US layoffs to AI as early job losses start to show",
+    "outlet": "MLQ",
+    "url": "https://mlq.ai/news/goldman-ties-208000-us-layoffs-to-ai-as-early-job-losses-start-to-show/",
+    "where": "MLQ",
+    "dateSeen": "2026-12-06",
+    "claimId": "ai-layoffs-208000-goldman",
+    "claim": "Goldman Sachs attributes about 208,000 US corporate layoffs since May 2023 to AI.",
+    "notes": "published 2026-12-03; Goldman Sachs strategist report (analysis, not a measured causal study); same report cited by People Matters on 2026-12-05; the same coverage notes an OECD survey finding few employers have cut staff because of AI"
+  }
+]
