@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "AI is disrupting entry-level work, report finds",
+    "outlet": "Semafor",
+    "url": "https://www.semafor.com/article/11/23/2026/ai-disrupting-entry-level-work-report-finds",
+    "where": "Semafor",
+    "dateSeen": "2026-12-07",
+    "claimId": "ai-hurting-young-job-seekers",
+    "claim": "AI is making it harder for young workers to start white-collar careers.",
+    "notes": "published 2026-11-23 (page read via WebFetch). Report by RAISE US with the Burning Glass Institute (labor research think tank). Figures: early-career opportunities fell 3-8% in heavily AI-using industries 2021-2026; about 1.5 million fewer white-collar jobs than pre-pandemic trends; 780,000 fewer middle-skilled office/admin jobs 2023-2025. Interested party: RAISE US was co-launched by Gina Raimondo and the article says it has tech-company backing; funding not disclosed on the page. Trend analysis, not a causal study. Same report as the WEOS/NPR row."
+  },
+  {
+    "headline": "AI is making it hard for young people to find work, report says",
+    "outlet": "NPR",
+    "url": "https://www.weos.org/2026-11-23/ai-is-making-it-hard-for-young-people-to-find-work-report-says",
+    "where": "WEOS",
+    "dateSeen": "2026-12-07",
+    "claimId": "ai-hurting-young-job-seekers",
+    "claim": "AI is making it harder for young workers to start white-collar careers.",
+    "notes": "published 2026-11-23 (page read via WebFetch); NPR story aired on WEOS (Morning Edition). Covers the Burning Glass Institute report (co-author Matt Sigelman) with RAISE US: employers in the most AI-adopting industries are pulling back on entry-level hiring; about 1.5 million fewer white-collar jobs than pre-pandemic trends. Trend analysis, not a causal study. Same report as the Semafor row."
+  }
+]
