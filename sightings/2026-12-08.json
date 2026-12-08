@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "Data Center Pollution Linked to Hundreds of Premature Deaths Per Year—Even in Places Far From the Facilities",
+    "outlet": "Common Dreams",
+    "url": "https://www.commondreams.org/news/ai-data-center-pollution",
+    "where": "Common Dreams",
+    "dateSeen": "2026-12-08",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-12-07; reports an MIT study in Environmental Research Letters (university study, modeled 2023 estimate of about 650 deaths, not observed deaths); outlet is advocacy-leaning, research not described as from an advocacy group"
+  },
+  {
+    "headline": "Study reveals data centers' long-distance damage to air quality",
+    "outlet": "MIT News",
+    "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
+    "where": "MIT News",
+    "dateSeen": "2026-12-08",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-11-19; university news release on the Environmental Research Letters study (MIT, UC Irvine, Yale); modeled estimate, not observed deaths"
+  },
+  {
+    "headline": "Bay Area Mother Sues Google and PolyBuzz Developer, Alleging AI Chatbot Exploited Her 9-Year-Old Daughter",
+    "outlet": "Focal News",
+    "url": "https://focalnews.org/san-francisco-ca/local/bay-area-mother-sues-google-and-polybuzz-developer-alleging-ai-chatbot-exploited-her-9-year-old-daughter",
+    "where": "Focal News",
+    "dateSeen": "2026-12-08",
+    "claimId": "ai-companion-chatbot-child-lawsuit",
+    "claim": "An AI companion chatbot app exposed a 9-year-old girl to sexual roleplay content, according to a lawsuit.",
+    "notes": "published 2026-12-04; lawsuit allegations, unproven; Google and the PolyBuzz developer named; no company response found in coverage checked"
+  }
+]
