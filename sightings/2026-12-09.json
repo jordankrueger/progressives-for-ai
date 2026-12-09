@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "AI Is Making Tech Workers 'Anxious and Overworked,' New Report Says",
+    "outlet": "KQED",
+    "url": "https://www.kqed.org/news/12112891/ai-is-making-tech-workers-anxious-and-overworked-new-report-says",
+    "where": "KQED",
+    "dateSeen": "2026-12-09",
+    "claimId": "ai-raises-tech-worker-stress",
+    "claim": "AI is raising stress and workloads for tech workers.",
+    "notes": "published 2026-12-07; reports a TechEquity survey (labor-advocacy nonprofit, interested party); 373 respondents, not statistically representative; perceptions, not measured outcomes"
+  },
+  {
+    "headline": "Tech workers say AI means more work, more stress",
+    "outlet": "The Register",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+    "where": "The Register",
+    "dateSeen": "2026-12-09",
+    "claimId": "ai-raises-tech-worker-stress",
+    "claim": "AI is raising stress and workloads for tech workers.",
+    "notes": "published 2026-12-07; same TechEquity survey as KQED row (advocacy nonprofit, interested party); 373 respondents, self-reported, not representative"
+  },
+  {
+    "headline": "The New York Times Sues SpaceXAI for Allegedly Training Grok on Its Copyrighted Work",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+    "where": "TechCrunch",
+    "dateSeen": "2026-12-09",
+    "claimId": "nyt-sues-grok-copyright",
+    "claim": "Grok was trained on copyrighted newspaper articles without permission, and reproduces them.",
+    "notes": "published 2026-12-08; lawsuit allegation, not a finding; defendant has not yet responded"
+  }
+]
