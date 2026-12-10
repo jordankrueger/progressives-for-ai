@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "Around one in six Korean teens who use AI chatbots have encountered self-harm methods, survey finds",
+    "outlet": "JKN",
+    "url": "https://news.jkn.co.kr/editions/english/post/1145044",
+    "where": "JKN",
+    "dateSeen": "2026-12-10",
+    "claimId": "ai-chatbots-self-harm-info-teens",
+    "claim": "About 16% of South Korean adolescents who use AI chatbots say they have encountered information about self-harm methods, directly or indirectly.",
+    "notes": "published 2026-12-04 (page date read via WebFetch). Save the Children survey of 429 adolescents aged 14-18 (Sept 2025) plus a 13-person focus group; released in the UN OHCHR / LSE report 'Our Digital World, Our Voice'. Exposure reported by teens, not a measured harm. Save the Children is a child-rights NGO (interested party)."
+  },
+  {
+    "headline": "The New York Times Sues SpaceX's AI Unit Over Grok Copyright Infringement",
+    "outlet": "GV Wire",
+    "url": "https://gvwire.com/2026/12/08/the-new-york-times-sues-spacexs-ai-unit-for-copyright-infringement/",
+    "where": "GV Wire",
+    "dateSeen": "2026-12-10",
+    "claimId": "nyt-sues-grok-copyright",
+    "claim": "Grok was trained on copyrighted newspaper articles without permission, and reproduces them.",
+    "notes": "published 2026-12-08 (page date read via WebFetch); carries a New York Times story. Complaint allegations, unproven; defendant has not publicly responded. Complaint filed in N.D. Cal. per this outlet."
+  },
+  {
+    "headline": "Lagos data centers tap strained aquifers as millions struggle for clean water",
+    "outlet": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/",
+    "where": "Mongabay",
+    "dateSeen": "2026-12-10",
+    "claimId": "data-centers-strain-water-supplies",
+    "claim": "Data centers in Lagos, Nigeria are drawing groundwater from strained coastal aquifers that residents rely on, and could deplete supply and worsen saltwater intrusion.",
+    "notes": "published 2026-12-04 (page date read via WebFetch). Evidence is mostly projected: no Lagos operator discloses water use, borehole withdrawals are not metered, and the state regulator has no consumption data. Reporter-led investigation, not a measured depletion study."
+  }
+]
