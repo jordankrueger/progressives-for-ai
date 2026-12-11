@@ -29,3 +29,11 @@ test('scrub strips addresses inside messages and drops extra data and breadcrumb
   assert.equal(out.extra, undefined);
   assert.equal(out.breadcrumbs, undefined);
 });
+
+test('scrub keeps only allowlisted fields (no contexts, tags, user, mechanism data or frame vars)', () => {
+  const all = scrub({ event_id: 'e1', level: 'error', contexts: { browser: {} }, tags: { a: 1 }, user: { id: 1 },
+    exception: { values: [{ type: 'TypeError', value: 'x', mechanism: { type: 'onerror', handled: false, data: { secret: 1 } }, stacktrace: { frames: [{ filename: '/a.js', vars: { pw: 1 } }] } }] } }, loc);
+  assert.deepEqual(Object.keys(all).filter((k) => all[k] !== undefined).sort(), ['event_id', 'exception', 'level', 'request']);
+  assert.deepEqual(all.exception.values[0].mechanism, { type: 'onerror', handled: false });
+  assert.equal(all.exception.values[0].stacktrace.frames[0].vars, undefined);
+});

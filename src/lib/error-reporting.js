@@ -2,25 +2,32 @@
 // The Sentry SDK (./error-sdk.js) is fetched only when the first error happens, so a page
 // that never breaks downloads nothing extra. Errors only: no tracing, no replay, no breadcrumbs.
 
-// No user data, no IP address, and page, script and in-text addresses without their query
-// string or #fragment, so a report can't carry anything a visitor typed into a link.
-const bare = (url) => (typeof url === 'string' ? url.split(/[?#]/)[0] : url);
-const cleanText = (text) => (typeof text === 'string' ? text.replace(/(https?:\/\/[^\s?#"'<>]+)[?#][^\s"'<>]*/g, '$1') : text);
+// Allowlist: the report is rebuilt from the fields needed to find the bug and nothing else
+// (no user, IP, contexts, tags, extra or breadcrumbs). Page, script and in-text addresses lose
+// their query string and #fragment, so a report can't carry anything typed into a link.
+const bare = (url) => (typeof url === 'string' ? url.split(/[?#]/)[0] : undefined);
+const cleanText = (text) => (typeof text === 'string' ? text.replace(/(https?:\/\/[^\s?#"'<>]+)[?#][^\s"'<>]*/g, '$1') : undefined);
 
 export function scrub(event, loc = globalThis.location) {
-  delete event.user;
-  delete event.extra; // where the SDK would serialize arbitrary objects
-  delete event.breadcrumbs;
-  event.request = { url: loc.origin + loc.pathname };
-  event.message = cleanText(event.message);
-  for (const ex of event.exception?.values ?? []) {
-    ex.value = cleanText(ex.value);
-    for (const f of ex.stacktrace?.frames ?? []) {
-      f.filename = bare(f.filename);
-      if (f.abs_path) f.abs_path = bare(f.abs_path);
-    }
-  }
-  return event;
+  const { event_id, timestamp, platform, level, sdk } = event;
+  return {
+    event_id, timestamp, platform, level, sdk,
+    message: cleanText(event.message),
+    request: { url: loc.origin + loc.pathname },
+    exception: event.exception && {
+      values: (event.exception.values ?? []).map((ex) => ({
+        type: ex.type,
+        value: cleanText(ex.value),
+        mechanism: ex.mechanism && { type: ex.mechanism.type, handled: ex.mechanism.handled },
+        stacktrace: ex.stacktrace && {
+          frames: (ex.stacktrace.frames ?? []).map((f) => ({
+            filename: bare(f.filename), abs_path: bare(f.abs_path), function: f.function,
+            lineno: f.lineno, colno: f.colno, in_app: f.in_app,
+          })),
+        },
+      })),
+    },
+  };
 }
 
 export function startErrorReporting(dsn) {
