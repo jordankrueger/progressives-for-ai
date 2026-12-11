@@ -19,7 +19,7 @@
     "@astrojs/sitemap": "^3.7.3",
     "@sentry/browser": "^11.26.0",
     "astro": "^6.4.6",
-    "js-yaml": "4.2.0",
+    "js-yaml": "4.3.3",
     "satori": "0.63.2",
     "sharp": "0.34.5"
   },
