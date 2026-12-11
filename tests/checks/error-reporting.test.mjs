@@ -20,3 +20,12 @@ test('scrub strips query strings and fragments from stack frame addresses', () =
   assert.equal(f1.abs_path, 'https://progressivesforai.com/x/');
   assert.equal(f2.filename, '/_astro/a.js');
 });
+
+test('scrub strips addresses inside messages and drops extra data and breadcrumbs', () => {
+  const out = scrub({ message: 'see https://x.org/a?token=1 now', extra: { __serialized__: { email: 'a@b.c' } }, breadcrumbs: [{}],
+    exception: { values: [{ value: 'fetch https://api.x.org/v1/u?email=a@b.c#f failed' }] } }, loc);
+  assert.equal(out.message, 'see https://x.org/a now');
+  assert.equal(out.exception.values[0].value, 'fetch https://api.x.org/v1/u failed');
+  assert.equal(out.extra, undefined);
+  assert.equal(out.breadcrumbs, undefined);
+});
