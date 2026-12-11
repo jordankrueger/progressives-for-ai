@@ -43,5 +43,9 @@ const ogDescription = "Technology doesn't have to be a tool of the powerful. Joi
     <Header />
     <slot />
     <Footer />
+    <script>
+      import { startErrorReporting } from '../lib/error-reporting.js';
+      startErrorReporting(import.meta.env.PUBLIC_GLITCHTIP_DSN);
+    </script>
 </body>
 </html>
