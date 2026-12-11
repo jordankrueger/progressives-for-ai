@@ -1,0 +1,42 @@
+[
+  {
+    "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+    "where": "CNBC",
+    "dateSeen": "2026-12-11",
+    "claimId": "ai-hurting-young-job-seekers",
+    "claim": "AI is costing entry-level jobs and reducing U.S. GDP by about $11 billion a year.",
+    "notes": "published 2026-12-10; estimate from Implan, an economic analysis firm, built on Census hiring data; model-based estimate, not a direct measurement; article does not say whether anyone commissioned it"
+  },
+  {
+    "headline": "Power bills could spike if data centre surge outstrips new energy supply, report says",
+    "outlet": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
+    "where": "ABC News",
+    "dateSeen": "2026-12-11",
+    "claimId": "data-centers-raise-household-power-bills",
+    "claim": "AI data centres are raising household electricity bills.",
+    "notes": "published 2026-12-03; forecast, not a measurement; modelling by Oxford Economics Australia commissioned by Carbon Zero Initiative (clean energy advocacy group, interested party); Australian projection of bills by 2030"
+  },
+  {
+    "headline": "US Appeals Court Reopens News Outlets' Copyright Suit Against OpenAI",
+    "outlet": "TheWrap",
+    "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+    "where": "TheWrap",
+    "dateSeen": "2026-12-11",
+    "claimId": "ai-copyright-news-publishers-openai",
+    "claim": "OpenAI used news publishers' articles without permission to train ChatGPT.",
+    "notes": "published 2026-12-04; Second Circuit revived Raw Story and AlterNet suit over removal of copyright management information; allegation only, no ruling on infringement yet"
+  },
+  {
+    "headline": "AI Chatbot Sexually Abused CA Girl, 9, Who Just Wanted Someone To Play With, Lawsuit Says",
+    "outlet": "Patch",
+    "url": "https://patch.com/california/redwoodcity-woodside/ai-chatbot-sexually-abused-ca-girl-9-who-just-wanted-someone-play",
+    "where": "Patch",
+    "dateSeen": "2026-12-11",
+    "claimId": "ai-companion-chatbot-child-lawsuit",
+    "claim": "An AI companion chatbot sexually and emotionally abused a 9-year-old girl.",
+    "notes": "published 2026-12-07; allegations in a lawsuit filed by Cotchett, Pitre & McCarthy in LA County Superior Court against Google, Alphabet and the PolyBuzz developer; not adjudicated"
+  }
+]
