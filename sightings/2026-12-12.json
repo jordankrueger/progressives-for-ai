@@ -1,0 +1,72 @@
+[
+  {
+    "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+    "where": "TechCrunch",
+    "dateSeen": "2026-12-12",
+    "claimId": "nyt-sues-grok-copyright",
+    "claim": "Training AI models on publishers' copyrighted articles without a license harms news organizations.",
+    "notes": "published 2026-12-08; lawsuit filing (allegations, no ruling); story is about a lawsuit, not a finding"
+  },
+  {
+    "headline": "AI-Related Job Cuts Hit Early-Career Workers Hardest, OECD Finds",
+    "outlet": "FairPlay Talks",
+    "url": "https://www.fairplaytalks.com/2026/12/09/ai-related-job-cuts-hit-early-career-workers-hardest-raising-concerns-over-future-talent-pipelines-oecd-finds/",
+    "where": "FairPlay Talks",
+    "dateSeen": "2026-12-12",
+    "claimId": "ai-hurting-young-job-seekers",
+    "claim": "AI is causing job cuts and hiring freezes that fall hardest on early-career workers.",
+    "notes": "published 2026-12-09; reports OECD survey, 'The Employment Impact of AI' (December 2026, day not given); OECD also says AI-linked cuts are rare and mostly via hiring freezes"
+  },
+  {
+    "headline": "AI-related job cuts resurge in November",
+    "outlet": "CFO Dive",
+    "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+    "where": "CFO Dive",
+    "dateSeen": "2026-12-12",
+    "claimId": "ai-blamed-layoffs-challenger-november",
+    "claim": "Employers are attributing a growing number of US job cuts to AI.",
+    "notes": "published 2026-12-03; figure is 20,992 US job cuts attributed to AI in November 2026, from Challenger, Gray & Christmas monthly tally; attribution is what employers reported"
+  },
+  {
+    "headline": "AI Chatbots Linked to Higher Depression and Anxiety Symptoms as Young Adults Turn to ChatGPT, Gemini",
+    "outlet": "TechTimes",
+    "url": "https://www.techtimes.com/articles/331982/20261202/ai-chatbots-linked-higher-depression-anxiety-symptoms-young-adults-turn-chatgpt-gemini.htm",
+    "where": "TechTimes",
+    "dateSeen": "2026-12-12",
+    "claimId": "ai-chatbots-worsen-young-adults-mental-health",
+    "claim": "Using AI chatbots for mental health support is linked to more depression and anxiety symptoms in young adults.",
+    "notes": "published 2026-12-02; JAMA Network Open cross-sectional survey of about 1,500 US adults aged 18-24; association only, researchers say not proof of causation"
+  },
+  {
+    "headline": "'Too Much' Tech: NY Teachers Weigh In on AI, Screens, and the Future of Learning",
+    "outlet": "New York Focus",
+    "url": "https://nysfocus.com/2026/12/01/new-york-teachers-ai-screens-survey",
+    "where": "New York Focus",
+    "dateSeen": "2026-12-12",
+    "claimId": "ai-cheating-erodes-teacher-student-trust",
+    "claim": "AI use is driving student cheating and over-reliance, and eroding trust between teachers and students.",
+    "notes": "published 2026-12-01; outlet's own non-random survey of 105 NY educators, not representative; about 60% reported dealing with students who cheated or became overly reliant on AI"
+  },
+  {
+    "headline": "Power bills could spike if data centre surge outstrips new energy supply, report says",
+    "outlet": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680",
+    "where": "ABC News",
+    "dateSeen": "2026-12-12",
+    "claimId": "data-centers-raise-household-power-bills",
+    "claim": "AI data centers are raising household electricity bills.",
+    "notes": "published 2026-12-03; modelling by Oxford Economics Australia commissioned by Carbon Zero Initiative, a clean energy advocacy group (interested party); forecast for 2030 under a 5 GW data centre scenario, not a measurement"
+  },
+  {
+    "headline": "Power Plant for Elon Musk Data Center Emits 19 Times More Nitrogen Oxide Than Expected: Study",
+    "outlet": "Common Dreams",
+    "url": "https://www.commondreams.org/news/spacex-data-center-pollution",
+    "where": "Common Dreams",
+    "dateSeen": "2026-12-12",
+    "claimId": "xai-memphis-data-center-nox-emissions",
+    "claim": "A gas plant powering an AI data center emits far more air pollution than its permit allows.",
+    "notes": "published 2026-12-08; reports MIT and Carbon Mapper study in PNAS using NASA TEMPO satellite data; measures one facility (xAI/SpaceX Colossus 2, Memphis) and the emissions were measured, not modelled"
+  }
+]
