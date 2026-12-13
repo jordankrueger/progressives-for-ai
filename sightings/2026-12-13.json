@@ -1,0 +1,52 @@
+[
+  {
+    "headline": "Data centers can produce pollution that is detectable from space, MIT study finds",
+    "outlet": "MIT News",
+    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+    "where": "MIT News",
+    "dateSeen": "2026-12-13",
+    "claimId": "xai-memphis-data-center-nox-emissions",
+    "claim": "A gas plant powering an AI data center emits far more air pollution than its permit allows.",
+    "notes": "published 2026-12-09 (page read via WebFetch); university release on the PNAS study (MIT with Carbon Mapper, a nonprofit); satellite-based model estimate of about 19x the permitted NOx rate at xAI/SpaceX Colossus 2, Memphis area, not a stack measurement"
+  },
+  {
+    "headline": "You Can See Elon Musk's AI Data Center Pollution From Space",
+    "outlet": "TIME",
+    "url": "https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study/",
+    "where": "TIME",
+    "dateSeen": "2026-12-13",
+    "claimId": "xai-memphis-data-center-nox-emissions",
+    "claim": "A gas plant powering an AI data center emits far more air pollution than its permit allows.",
+    "notes": "published 2026-12-11 (page read via WebFetch); reports the PNAS study using NASA TEMPO satellite data (about 1,920 lb NOx per hour over eight months, per TIME); the permit comparison is the study's modelled estimate; company response not found on the page"
+  },
+  {
+    "headline": "Study: Pollution from data center power demand contributed to hundreds of deaths",
+    "outlet": "WAMC",
+    "url": "https://wamc.org/news/2026-12-10/study-pollution-from-data-center-power-demand-contributed-to-hundreds-of-deaths",
+    "where": "WAMC",
+    "dateSeen": "2026-12-13",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Air pollution from US data center electricity was associated with about 650 premature deaths in 2023.",
+    "notes": "published 2026-12-10 (page read via WebFetch); MIT study in Environmental Research Letters; deaths are modelled, not counted (95% CI 559-740); the authors say it does not mean every AI request causes a measurable health effect"
+  },
+  {
+    "headline": "AI blamed for nearly 21,000 job cuts in November",
+    "outlet": "NewsNation",
+    "url": "https://finance.yahoo.com/economy/articles/ai-blamed-nearly-21-000-151345165.html",
+    "where": "Yahoo Finance",
+    "dateSeen": "2026-12-13",
+    "claimId": "ai-blamed-layoffs-challenger-november",
+    "claim": "AI-linked layoffs rose to about 21,000 in November 2026, about 28% of US job cuts that month.",
+    "notes": "published 2026-12-06 (Yahoo Finance copy, page read via WebFetch; the page cites NewsNation); figure is Challenger, Gray & Christmas's tally of cuts employers attributed to AI, so it reflects stated reasons, not proven causes"
+  },
+  {
+    "headline": "Young people using chatbot show higher risks of depression and anxiety",
+    "outlet": "Knowridge",
+    "url": "https://knowridge.com/2026/12/young-people-using-chatbot-show-higher-risks-of-depression-and-anxiety/",
+    "where": "Knowridge",
+    "dateSeen": "2026-12-13",
+    "claimId": "ai-chatbots-worsen-young-adults-mental-health",
+    "claim": "Young adults who used chatbots for mental health support reported more depressive and anxiety symptoms.",
+    "notes": "published 2026-12-10 (page read via WebFetch); reports the JAMA Network Open survey of about 1,500 US adults aged 18-24; cross-sectional, association not cause; aggregator-style site"
+  }
+]
