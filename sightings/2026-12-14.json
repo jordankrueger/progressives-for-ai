@@ -1,0 +1,62 @@
+[
+  {
+    "headline": "AI chatbots are hurting student learning now, RAND analyst argues",
+    "outlet": "RAND",
+    "url": "https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html",
+    "where": "RAND",
+    "dateSeen": "2026-12-14",
+    "claimId": "ai-chatbots-harm-student-learning",
+    "claim": "General-purpose AI chatbots are reducing student learning because students offload thinking to them.",
+    "notes": "published 2026-12-07 (page read via WebFetch). RAND commentary by Heather L. Schwartz, not a new study. Cites a Chinese student working paper (30 months, 26,000+ students, about 20% lower closed-book exam scores), an NBER Tennessee tutor trial, classroom observations, and a RAND teen survey. Mixes working papers with commentary; advocates limiting K-12 access."
+  },
+  {
+    "headline": "Young job seekers face AI-driven squeeze, Burning Glass study finds",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/08/young-workers-ai-entry-level-software-jobs-bar-going-up-burning-glass-girls-who-code/",
+    "where": "Fortune",
+    "dateSeen": "2026-12-14",
+    "claimId": "ai-hurting-young-job-seekers",
+    "claim": "AI is making it harder for young workers to start white-collar careers.",
+    "notes": "published 2026-12-08 (page read via WebFetch). Based on a Burning Glass Institute and Girls Who Code study of job postings and career histories, plus a Stanford Digital Economy Lab study. Entry-level software postings asking for 2 years or less fell from 19.3% to 14.1% (2022-2026). Correlation with AI use, not a causal estimate. Girls Who Code is a partner in the study (nonprofit, interested party)."
+  },
+  {
+    "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+    "outlet": "CBS News",
+    "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
+    "where": "CBS News",
+    "dateSeen": "2026-12-14",
+    "claimId": "ai-hurting-young-job-seekers",
+    "claim": "AI is costing entry-level jobs and reducing U.S. GDP by about $11 billion a year.",
+    "notes": "published 2026-12-10 (page read via WebFetch). Same Implan estimate as the CNBC row: 159,000 fewer 22-24-year-olds hired in AI-exposed industries since ChatGPT (Census data); about 80,000 additional jobs lost in other sectors; GDP loss $11.1 billion. Model-based estimate, not a measurement. Article does not say whether anyone commissioned it."
+  },
+  {
+    "headline": "Data center backup generators and power plants raise local pollution risks, NC State expert says",
+    "outlet": "NC State University",
+    "url": "https://cnr.ncsu.edu/news/2026/12/data-centers-impact-air-quality-public-health/",
+    "where": "NC State University",
+    "dateSeen": "2026-12-14",
+    "claimId": "data-centers-local-air-pollution-health",
+    "claim": "Data center emissions, including backup diesel generators and power plants that supply them, raise local pollution and the risk of premature death and asthma.",
+    "notes": "published 2026-12-03 (page read via WebFetch). University news item quoting Jennifer Richmond-Bryant, an exposure researcher. Expert analysis of one North Carolina permit, not a new measurement study. Says the permit underestimated generator emissions; cites an EPA assessment and a CBS-reported Harvard study without dates."
+  },
+  {
+    "headline": "Virginia data center backup generators raise health concerns, report says",
+    "outlet": "Piedmont Environmental Council",
+    "url": "https://www.pecva.org/region/loudoun/press-release-report-modeling-and-smart-monitoring-of-data-center-air-pollution-are-needed-now/",
+    "where": "Piedmont Environmental Council",
+    "dateSeen": "2026-12-14",
+    "claimId": "data-centers-local-air-pollution-health",
+    "claim": "Data center emissions, including backup diesel generators, raise health concerns for nearby Virginia residents, and current monitoring cannot show how much a site adds.",
+    "notes": "published 2026-12-02 (page read via WebFetch; originally posted 2026-12-01). Advocacy group's own press release on a report it commissioned (prepared by Empower Analytics Group); interested party. Health figures (3.4-6.5 premature deaths) come from a separate study of a gas-turbine campus, not from generators."
+  },
+  {
+    "headline": "U.S. data centers draw on local water systems serving tens of millions of residents, preliminary estimate says",
+    "outlet": "AI Weekly",
+    "url": "https://aiweekly.co/alerts/us-data-centres-consume-104m-gallons-of-water-daily-study-finds",
+    "where": "AI Weekly",
+    "dateSeen": "2026-12-14",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "US data centers consume about 104 million gallons of water a day, drawn from local water systems that serve tens of millions of residents.",
+    "notes": "published 2026-12-11 (page read via WebFetch). Aggregator summarizing a UC Riverside estimate (Shaolei Ren's team) posted 2026-12-07; unpublished and not peer reviewed. Includes an on-site cooling plus power-plant water figure for 2024; 857 of 86,733 water units supply 1,451 facilities, potentially affecting 42.2 million residents. Experts quoted say national totals look modest and local impacts are the concern."
+  }
+]
