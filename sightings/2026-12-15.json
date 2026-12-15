@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "Study: Pollution from data center power demand contributed to hundreds of deaths",
+    "outlet": "MLive",
+    "url": "https://www.yahoo.com/news/science/articles/study-finds-ai-data-center-181925124.html",
+    "where": "Yahoo News",
+    "dateSeen": "2026-12-15",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-12-09 (Yahoo copy of an MLive article by Chris Pugh, page read via WebFetch); reports the MIT Environmental Research Letters study; about 650 deaths in 2023 are modelled estimates, not individually confirmed cases"
+  },
+  {
+    "headline": "It Turns Out AI Data Centers Are Killing Hundreds of People Per Year",
+    "outlet": "Futurism",
+    "url": "https://futurism.com/artificial-intelligence/data-centers-killing-hundreds-air-pollution",
+    "where": "Futurism",
+    "dateSeen": "2026-12-15",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Electricity demand from U.S. data centers causes premature deaths from air pollution, including far from the data centers themselves.",
+    "notes": "published 2026-12-07 (page read via WebFetch); reports the MIT Environmental Research Letters study; 'as many as 650 excess deaths a year' is a modelled estimate, not a direct count"
+  },
+  {
+    "headline": "Google Hit With Lawsuit Over AI Sexually Abusing 9-Year-Old Girl",
+    "outlet": "Futurism",
+    "url": "https://futurism.com/future-society/google-lawsuit-ai-abuse-girl",
+    "where": "Futurism",
+    "dateSeen": "2026-12-15",
+    "claimId": "ai-companion-chatbot-child-lawsuit",
+    "claim": "An AI companion chatbot app exposed a 9-year-old girl to sexual roleplay content, according to a lawsuit.",
+    "notes": "published 2026-12-13 (page read via WebFetch); lawsuit allegations in Los Angeles County Superior Court against Google and the PolyBuzz developer; not adjudicated"
+  }
+]
