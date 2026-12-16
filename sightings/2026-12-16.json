@@ -1,0 +1,52 @@
+[
+  {
+    "headline": "Meta leak reveals plans to destroy millions of books for AI training at a scale that shook the global supply of scanners",
+    "outlet": "Digital Trends",
+    "url": "https://www.digitaltrends.com/cool-tech/meta-leak-reveals-plans-to-destroy-millions-of-books-for-ai-training-at-a-scale-that-shook-the-global-supply-of-scanners/",
+    "where": "Digital Trends",
+    "dateSeen": "2026-12-16",
+    "claimId": "meta-book-scanning-ai-training",
+    "claim": "Meta bought physical books in bulk, removed their bindings and scanned them to train its AI models.",
+    "notes": "published 2026-12-14 (page read via WebFetch); allegations from unsealed court filings, first reported by Politico; not adjudicated; sources differ on scale (up to 20 million books vs at least 3 million)"
+  },
+  {
+    "headline": "BA condemns Meta's 'egregious' plan to 'scan and destroy 20 million books'",
+    "outlet": "The Bookseller",
+    "url": "https://www.thebookseller.com/news/ba-condemns-metas-egregious-plan-to-scan-and-destroy-20-million-books",
+    "where": "The Bookseller",
+    "dateSeen": "2026-12-16",
+    "claimId": "meta-book-scanning-ai-training",
+    "claim": "Meta bought physical books in bulk, removed their bindings and scanned them to train its AI models.",
+    "notes": "published 2026-12-15 (page read via WebFetch); allegations from unsealed court documents, not adjudicated; the Booksellers Association's condemnation is an interested party's reaction"
+  },
+  {
+    "headline": "1 in 4 says \"AI started it\" ... 77% of teens using AI chatbots exposed to sexual and violent conversations",
+    "outlet": "Kyunghyang Shinmun",
+    "url": "https://www.khan.co.kr/en/article/202612160640077/",
+    "where": "Kyunghyang Shinmun",
+    "dateSeen": "2026-12-16",
+    "claimId": "ai-character-chatbots-teen-harmful-storylines",
+    "claim": "Most teens who use AI character chatbots have encountered harmful storylines, including sexual content.",
+    "notes": "published 2026-12-16 (page read via WebFetch); survey released 2026-12-15 by Acorn Labs, an IT agency (company's own survey, interested party); 551 users aged 14-49 of two character-chat platforms, 119 aged 14-18; self-selected sample, small teen subgroup, not representative; 77.3% of teens reported at least one harmful storyline"
+  },
+  {
+    "headline": "MIT study says air pollution from AI data centers killed 650 people in 2023",
+    "outlet": "Washington Times",
+    "url": "https://www.washingtontimes.com/news/2026/dec/7/mit-study-says-air-pollution-ai-data-centers-killed-650-people-2023/",
+    "where": "Washington Times",
+    "dateSeen": "2026-12-16",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Air pollution from US data center electricity was associated with about 650 premature deaths in 2023.",
+    "notes": "published 2026-12-07 (page read via WebFetch); MIT-led study in Environmental Research Letters, published 2026-11-19; deaths are modelled, not counted (95% CI 559-740)"
+  },
+  {
+    "headline": "Air pollution from data centers can travel far from where they're built",
+    "outlet": "Earth.com",
+    "url": "https://www.earth.com/environment/air-pollution-from-data-centers-can-travel-far-from-where-theyre-built/",
+    "where": "Earth.com",
+    "dateSeen": "2026-12-16",
+    "claimId": "data-centers-air-pollution-deaths",
+    "claim": "Air pollution from US data center electricity was associated with about 650 premature deaths in 2023.",
+    "notes": "published 2026-12-12 (page read via WebFetch); reports the MIT-led Environmental Research Letters study (Chen, Selin et al.); deaths are modelled estimates, not observed counts"
+  }
+]
