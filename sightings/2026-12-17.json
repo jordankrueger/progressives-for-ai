@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "AI could increase global emissions by 11% by 2040, study finds",
+    "outlet": "phys.org",
+    "url": "https://phys.org/news/2026-12-ai-global-emissions.html",
+    "where": "phys.org",
+    "dateSeen": "2026-12-17",
+    "claimId": "ai-raises-global-emissions-2040",
+    "claim": "AI could raise cumulative global CO2 emissions through 2040 by 11% compared with a no-AI scenario, under strong climate misalignment of AI.",
+    "notes": "published 2026-12-16 (page date read via WebFetch). Reports a Nature Climate Change paper ('Artificial intelligence drives divergent emission futures', Imperial College London authors). Scenario-based analysis, not a single forecast; the article calls the scenarios 'illustrative rather than predictions'. Same study: emissions could be 1.4% lower with climate-aligned AI. Drivers include AI's effect on fossil fuel extraction, not only data center electricity."
+  },
+  {
+    "headline": "Double-edged sword: AI chatbots can make mental health worse",
+    "outlet": "1News",
+    "url": "https://www.1news.co.nz/2026/12/07/double-edged-sword-ai-chatbots-can-make-mental-health-worse/",
+    "where": "1News",
+    "dateSeen": "2026-12-17",
+    "claimId": "ai-chatbots-worsen-young-adults-mental-health",
+    "claim": "Young adults who use chatbots for mental health support report more depressive and anxiety symptoms.",
+    "notes": "published 2026-12-07 (page date read via WebFetch; byline Sun Dec 6). Reports the Rutgers survey in JAMA Network Open (1,500+ people aged 18-24; about 27% used a chatbot for mental health support in the past 30 days). Association only, cross-sectional; the article headline ('can make mental health worse') goes beyond what the survey shows. Clinician comments in the article are anecdotal."
+  }
+]
