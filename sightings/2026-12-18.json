@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "Teens using homework AI trail peers by nearly 9 cognitive points, and two specific thinking skills stand out, researchers find",
+    "outlet": "PsyPost",
+    "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+    "where": "PsyPost",
+    "dateSeen": "2026-12-18",
+    "claimId": "ai-chatbots-lower-teen-cognition",
+    "claim": "Teens who use educational AI chatbots score lower on cognitive tests than teens who do not.",
+    "notes": "published 2026-12-15 (page read via WebFetch); reports BMC Medicine study led by Jason M. Nagata (UCSF) using ABCD Study data; 780 adolescents, only 40 educational chatbot users; about 8.8 points lower on cognitive composite; cross-sectional association, authors say they cannot show whether chatbot use precedes lower scores"
+  },
+  {
+    "headline": "Appeals Court Revives News Publishers' Copyright Case Against OpenAI",
+    "outlet": "The Brief",
+    "url": "https://www.thebrief.news/en/standard/article/51503/appeals-court-revives-news-publishers-copyright-case-against-openai",
+    "where": "The Brief",
+    "dateSeen": "2026-12-18",
+    "claimId": "ai-copyright-news-publishers-openai",
+    "claim": "OpenAI used news publishers' articles without permission to train ChatGPT.",
+    "notes": "published 2026-12-08 (page read via WebFetch); ruling dated 2026-12-04 per Justia docket for 2d Cir. No. 25-1756; Second Circuit revived Raw Story and AlterNet claims over removal of copyright management information; procedural ruling, does not decide the copyright argument; allegation only"
+  },
+  {
+    "headline": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
+    "outlet": "Texas Tribune",
+    "url": "https://www.click2houston.com/news/texas/2026/12/17/four-data-centers-are-coming-to-this-drought-prone-texas-county-how-much-water-will-they-need/",
+    "where": "Click2Houston",
+    "dateSeen": "2026-12-18",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Four planned data centers in a drought-prone Texas county could use about 25 million gallons of water a day for power generation.",
+    "notes": "published 2026-12-17 (page read via WebFetch; Texas Tribune story republished by KPRC Click2Houston); HARC water impact calculator estimate, a projection that assumes 80% capacity and grid connection the companies have not confirmed; about 15 times Lockhart's daily use per the story; local-impact story, not a county measurement"
+  }
+]
