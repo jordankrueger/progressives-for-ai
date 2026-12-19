@@ -1,0 +1,42 @@
+[
+  {
+    "headline": "Meta planned to scan and destroy millions of books for AI, court docs reveal",
+    "outlet": "AOL",
+    "url": "https://www.aol.com/articles/meta-planned-scan-destroy-millions-235748000.html",
+    "where": "AOL",
+    "dateSeen": "2026-12-19",
+    "claimId": "meta-book-scanning-ai-training",
+    "claim": "Meta planned to buy physical books, cut off their bindings, scan them for AI training, and discard the paper.",
+    "notes": "published 2026-12-18 (page date read via WebFetch). Reports unsealed filings in the Kadrey v. Meta copyright case, citing USA Today. Allegations from court documents; the suit is ongoing and Meta defends its fair-use position. The 20 million figure is an internal target, not a completed count."
+  },
+  {
+    "headline": "Meta Planned to Scan and Destroy Millions of Books for AI, Court Docs Reveal",
+    "outlet": "Inside AI",
+    "url": "https://insideai.news/news/ai-policy-and-regulation/meta-project-vellum-book-scanning-ai-training/17400/",
+    "where": "Inside AI",
+    "dateSeen": "2026-12-19",
+    "claimId": "meta-book-scanning-ai-training",
+    "claim": "Meta planned to buy physical books, cut off their bindings, scan them for AI training, and discard the paper.",
+    "notes": "published 2026-12-19 (page date read via WebFetch). Same unsealed court filings as the AOL report. Relies on a fair-use distinction drawn from the Anthropic case. Allegations in an ongoing suit."
+  },
+  {
+    "headline": "Newsweek sues OpenAI over use of articles for AI training",
+    "outlet": "tafs.uz",
+    "url": "https://tafs.uz/en/2026/12/18/newsweek-sues-openai-over-use-of-articles-for-ai-training",
+    "where": "tafs.uz",
+    "dateSeen": "2026-12-19",
+    "claimId": "newsweek-sues-openai-training",
+    "claim": "OpenAI scraped Newsweek's articles to train ChatGPT without permission or payment.",
+    "notes": "published 2026-12-18 (page date read via WebFetch). Newsweek filed a proposed class action in the US District Court for the Southern District of New York on 2026-12-17. Allegation in a complaint, not a court finding. The plaintiff is a publisher with a financial interest in the outcome. Secondhand outlet; a primary outlet was not readable (403) or dated."
+  },
+  {
+    "headline": "Analysis Warns of 'Enormous Amount of Pollution' as AI Data Center Boom Leads to More Gas-Fired Plants",
+    "outlet": "Common Dreams",
+    "url": "https://www.commondreams.org/news/natural-gas-data-centers",
+    "where": "Common Dreams",
+    "dateSeen": "2026-12-19",
+    "claimId": "data-centers-gas-plants-emissions",
+    "claim": "At least 130 gas-fired plants planned to power US data centers could emit up to 864 million tons of greenhouse gases a year, and about 209,000 tons of criteria air pollutants.",
+    "notes": "published 2026-12-16 (page date read via WebFetch). Analysis by the Environmental Integrity Project, an advocacy group (interested party). Emissions figures are a projection if all proposed plants run at full capacity, not a measurement. Plant count is up 76% since April (74 earlier). Figures taken from news coverage; the EIP report itself was not opened."
+  }
+]
