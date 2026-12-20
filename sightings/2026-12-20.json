@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "Planned gas plants for AI data centers could emit up to 864 million tons of greenhouse gases a year",
+    "outlet": "Environmental Integrity Project",
+    "url": "https://environmentalintegrity.org/news/ai-boom-drives-76-increase-in-proposed-gas-power-plants-for-data-centers-since-april/",
+    "where": "Environmental Integrity Project",
+    "dateSeen": "2026-12-20",
+    "claimId": "data-centers-gas-plants-emissions",
+    "claim": "At least 130 gas-fired plants planned to power US data centers could emit up to 864 million tons of greenhouse gases a year, and about 209,000 tons of criteria air pollutants.",
+    "notes": "published 2026-12-16 (page read via WebFetch); advocacy group's own report (interested party); figures are maximum potential emissions from proposed plants (130 plants as of 2026-11-16, up 76% since April, 191 GW), not measurements; the article does not say whether full-capacity operation is assumed"
+  },
+  {
+    "headline": "49 US News Publishers Sue OpenAI & Microsoft for Copyright Infringement",
+    "outlet": "Phemex",
+    "url": "https://phemex.com/news/article/49-us-news-publishers-sue-openai-and-microsoft-over-ai-training-copyright-infringement-106987",
+    "where": "Phemex",
+    "dateSeen": "2026-12-20",
+    "claimId": "ai-copyright-publishers-sue-openai-microsoft",
+    "claim": "OpenAI and Microsoft used news publishers' articles without permission to train AI models, according to a 49-publisher lawsuit.",
+    "notes": "published 2026-12-18 (page read via WebFetch); suit filed 2026-12-16 in US District Court, Southern District of New York, per the article; secondhand crypto-news aggregator, no primary complaint linked; allegations, not adjudicated; plaintiffs are publishers with a financial interest in the outcome"
+  }
+]
