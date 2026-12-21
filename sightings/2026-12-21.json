@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "Data centers' growing electricity demand could strain Western water supplies, new study finds",
+    "outlet": "KUNR / Mountain West News Bureau",
+    "url": "https://knpr.org/2026-12-17/data-centers-electricity-demand-strain-western-water-new-study",
+    "where": "KNPR",
+    "dateSeen": "2026-12-21",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Nevada's new data centers could use about 7 billion gallons of water a year by 2036, mostly through power plant cooling for the electricity they need.",
+    "notes": "published 2026-12-17 (page read via WebFetch); reports a Desert Research Institute model (McKenna, Henzl); projections, not measured use; on-site cooling middle estimate 4 billion gallons/yr (range 1.4-20 billion); excludes existing data centers; operators generally do not disclose water or energy use"
+  },
+  {
+    "headline": "Data centers can produce pollution detectable from space, MIT study finds",
+    "outlet": "MIT News",
+    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+    "where": "MIT News",
+    "dateSeen": "2026-12-21",
+    "claimId": "data-centers-local-air-pollution-health",
+    "claim": "Gas turbines powering a large US AI data center emit nitrogen oxides at a rate far above what standard emissions controls would produce.",
+    "notes": "published 2026-12-09 (page read via WebFetch); PNAS study (Gauld, Varon; MIT, with Carbon Mapper) using NASA TEMPO satellite data; one facility (Colossus 2, Memphis) over one year; the 19x comparison is the researchers' counterfactual estimate; coarse ~4 km satellite resolution; a nearby power station is also a possible source; the data center is installing controls"
+  }
+]
