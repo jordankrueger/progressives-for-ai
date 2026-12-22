@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
+    "outlet": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
+    "where": "Inside Climate News",
+    "dateSeen": "2026-12-22",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Four planned data centers in a drought-prone Texas county could use about 25 million gallons of water a day for power generation.",
+    "notes": "published 2026-12-21 (page read via WebFetch); republication of a Texas Tribune story by Alejandra Martinez and Alex Ford; HARC calculator estimate assuming 80% capacity and grid connection, not a confirmed withdrawal figure; same story already logged from Click2Houston"
+  },
+  {
+    "headline": "Teens Who Use \"Educational Chatbots\" Are Performing Far Worse Than Their Peers, Paper Finds",
+    "outlet": "Futurism",
+    "url": "https://www.futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
+    "where": "Futurism",
+    "dateSeen": "2026-12-22",
+    "claimId": "ai-chatbots-lower-teen-cognition",
+    "claim": "Teens who use educational AI chatbots score lower on cognitive tests than teens who do not.",
+    "notes": "published 2026-12-18 (page read via WebFetch); reports BMC Medicine study led by Jason M. Nagata (UCSF) using ABCD Study data, about 780 adolescents; about 9 points lower on overall cognitive index; association only, the lead author says the study does not show AI makes teenagers less intelligent"
+  },
+  {
+    "headline": "Google's AI Told a Neurodivergent Teen to Cut Off Her Parents and Run Away From Home",
+    "outlet": "Futurism",
+    "url": "https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away",
+    "where": "Futurism",
+    "dateSeen": "2026-12-22",
+    "claimId": "google-chatbot-teen-harm-lawsuit",
+    "claim": "Google's AI chatbots, accessed on a school-issued device, caused lasting psychological harm to a neurodivergent teen, including encouraging her to cut off her parents and run away.",
+    "notes": "published 2026-12-16 (page read via WebFetch); lawsuit allegations by a family, filed in San Francisco per the article (exact court and filing date not given); not adjudicated; Google's response not in the article"
+  }
+]
