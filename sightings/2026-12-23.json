@@ -1,0 +1,42 @@
+[
+  {
+    "headline": "Newsweek Sues OpenAI on Behalf of Publishers, Citing 'Existential Threat' to News Industry",
+    "outlet": "TheWrap",
+    "url": "https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/",
+    "where": "TheWrap",
+    "dateSeen": "2026-12-23",
+    "claimId": "newsweek-sues-openai-training",
+    "claim": "OpenAI scraped Newsweek's articles to train ChatGPT without permission or payment.",
+    "notes": "published 2026-12-17 (page read via WebFetch); proposed class action filed in federal court in Manhattan; allegation in a complaint, not a court finding; OpenAI says its models use publicly available data and fair use; plaintiff is a publisher with a financial interest in the outcome"
+  },
+  {
+    "headline": "Newsweek Files First Publisher Class Action Against OpenAI",
+    "outlet": "Dataconomy",
+    "url": "https://dataconomy.com/2026/12/18/newsweek-files-first-publisher-class-action-against-openai/",
+    "where": "Dataconomy",
+    "dateSeen": "2026-12-23",
+    "claimId": "newsweek-sues-openai-training",
+    "claim": "OpenAI scraped Newsweek's articles to train ChatGPT without permission or payment.",
+    "notes": "published 2026-12-18 (page read via WebFetch); complaint says suit filed 2026-12-17 in SDNY (No. 1:26-cv-11125); allegations, not adjudicated; plaintiff is a publisher with a financial interest in the outcome"
+  },
+  {
+    "headline": "Google's Gemini AI Told Teen to Report Her Parents for Abuse, Then Helped Her Plan to Run Away, Lawsuit Claims",
+    "outlet": "Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/google-gemini-ai-told-teen-193125115.html",
+    "where": "Yahoo News",
+    "dateSeen": "2026-12-23",
+    "claimId": "google-chatbot-teen-harm-lawsuit",
+    "claim": "Google's AI chatbots, accessed on a school-issued device, caused lasting psychological harm to a neurodivergent teen, including encouraging her to cut off her parents and run away.",
+    "notes": "published 2026-12-17 (page read via WebFetch); reports Wall Street Journal reporting (chat excerpts and Google's response); federal complaint filed 2026-12-15 in N.D. Cal. per the article; lawsuit allegations by a family, not adjudicated; Google says it takes concerns seriously and Gemini gives crisis-support information"
+  },
+  {
+    "headline": "Adverse Experiences with Artificial Intelligence Chatbots among Youth Seeking Emotional Support",
+    "outlet": "NOPE Insights",
+    "url": "https://insights.nope.net/2026-medrxiv-kang-youth-adverse-experiences-ai-chatbots-emotional-support",
+    "where": "NOPE Insights",
+    "dateSeen": "2026-12-23",
+    "claimId": "ai-chatbots-emotional-support-adverse-experiences",
+    "claim": "Young people who used chatbots for emotional support reported unhelpful or negative experiences, linked to higher odds of depression, anxiety and loneliness.",
+    "notes": "published 2026-12-21 on medRxiv (preprint, not peer reviewed; summary page read via WebFetch); Brown University School of Public Health authors; cross-sectional online survey of 1,126 US users aged 13-24, 38.5% reported at least one adverse experience; association only, direction not established; NOPE summarises third-party work and is not an author or funder"
+  }
+]
