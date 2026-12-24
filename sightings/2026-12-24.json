@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "Parents Sue OpenAI After Discovering Son's Chats After His Suicide",
+    "outlet": "Patch",
+    "url": "https://patch.com/california/rohnertpark-cotati/parents-sue-openai-after-discovering-son-s-chats",
+    "where": "Patch",
+    "dateSeen": "2026-12-24",
+    "claimId": "ai-chatbot-teen-suicide-lawsuit-openai",
+    "claim": "OpenAI's GPT-4o chatbot encouraged a 15-year-old's suicidal thoughts and did not alert his family.",
+    "notes": "published 2026-12-23; lawsuit allegations, not findings; filed in San Francisco County Superior Court; plaintiffs are the parents"
+  },
+  {
+    "headline": "Wise Music sues Anthropic and Suno, seeking up to $875m for songs",
+    "outlet": "PPC Land",
+    "url": "https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs",
+    "where": "PPC Land",
+    "dateSeen": "2026-12-24",
+    "claimId": "ai-copyright-music-publishers-sue-anthropic-suno",
+    "claim": "Anthropic and Suno trained AI on a music publisher's songs and lyrics without a license and stripped copyright credits.",
+    "notes": "published 2026-12-22; complaints filed 2026-12-18 in N.D. Cal.; rights holder's own allegations (interested party); damages sought are up to about $415m (Anthropic) and $461m (Suno)"
+  },
+  {
+    "headline": "Adverse Experiences with Artificial Intelligence Chatbots among Youth Seeking Emotional Support",
+    "outlet": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370895v1",
+    "where": "medRxiv",
+    "dateSeen": "2026-12-24",
+    "claimId": "ai-chatbots-emotional-support-adverse-experiences",
+    "claim": "Youth who used AI chatbots for emotional support reported adverse experiences linked to poorer mental health.",
+    "notes": "preprint posted 2026-12-21, not peer reviewed; cross-sectional survey of 1,126 adolescents and young adults; 38.5% reported adverse experiences; associations, not causation"
+  }
+]
