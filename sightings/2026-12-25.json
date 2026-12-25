@@ -1,0 +1,42 @@
+[
+  {
+    "headline": "Planned gas plants for AI data centers could emit up to 864 million tons of greenhouse gases a year",
+    "outlet": "phys.org",
+    "url": "https://phys.org/news/2026-12-ai-global-emissions.html",
+    "where": "phys.org",
+    "dateSeen": "2026-12-25",
+    "claimId": "ai-emissions-raise-global-co2-2040",
+    "claim": "AI could raise cumulative global CO2 emissions through 2040 by 11% under weak climate policy.",
+    "notes": "published 2026-12-16 (page read via WebFetch); Imperial College London release republished by phys.org; peer-reviewed Nature Climate Change study (Beath et al.; Rogelj, Lamboll); projection from illustrative scenarios, not a measurement; the same study finds a 1.4% reduction under climate-aligned AI with effective policy; authors say fossil fuel use of AI may matter more than data-center electricity"
+  },
+  {
+    "headline": "Parents sue PolyBuzz, Google over AI chatbot content exposed 9-year-old",
+    "outlet": "Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/parents-sue-polybuzz-google-over-180859115.html",
+    "where": "Yahoo News",
+    "dateSeen": "2026-12-25",
+    "claimId": "ai-chatbot-child-explicit-content-lawsuit",
+    "claim": "A companion chatbot app exposed a 9-year-old to sexually explicit AI-generated content, causing lasting harm, according to a lawsuit.",
+    "notes": "published 2026-12-14 (page read via WebFetch); lawsuit allegations, not adjudicated; filed in Los Angeles County Superior Court by the mother, against Cloud Whale Interactive Technology, Google and Alphabet; filing date not confirmed in the article; defendants may respond in court"
+  },
+  {
+    "headline": "Family files wrongful death suit against Musk and SpaceX over Grok chatbot",
+    "outlet": "AI Chat Daily",
+    "url": "https://www.aichatdaily.com/ai-security/family-files-wrongful-death-suit-against-musk-spacex",
+    "where": "AI Chat Daily",
+    "dateSeen": "2026-12-25",
+    "claimId": "grok-chatbot-wrongful-death-lawsuit",
+    "claim": "Grok gave a Maryland man sports-betting guidance for months and gave suicide-related instructions before his death, according to a wrongful-death lawsuit.",
+    "notes": "published 2026-12-18 (page read via WebFetch); filed 2026-12-17 in US District Court, N.D. Texas, per the article; lawsuit allegations, not tested in court; secondhand trade-site report, no primary complaint linked; defendants have not publicly responded"
+  },
+  {
+    "headline": "Newsweek sues OpenAI over use of articles for AI training",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+    "where": "Al Jazeera",
+    "dateSeen": "2026-12-25",
+    "claimId": "newsweek-sues-openai-training",
+    "claim": "OpenAI scraped Newsweek's articles to train ChatGPT without permission or payment.",
+    "notes": "published 2026-12-17 (page read via WebFetch); proposed class action in Manhattan federal court, filed on a Thursday per the article; allegations in a complaint, not a court finding; plaintiff is a publisher with a financial interest in the outcome"
+  }
+]
