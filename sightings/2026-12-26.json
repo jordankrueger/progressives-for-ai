@@ -1,0 +1,72 @@
+[
+  {
+    "headline": "Power generation is driving up water use for data centers",
+    "outlet": "Texas Tribune",
+    "url": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/",
+    "where": "Texas Tribune",
+    "dateSeen": "2026-12-26",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Four planned data centers in a drought-prone Texas county could use about 25 million gallons of water a day for power generation.",
+    "notes": "published 2026-12-17 (page date read via WebFetch). Original reporting by Alejandra Martinez and Alex Ford with the Houston Advanced Research Center (HARC). The 25 million gallon figure is a HARC calculator estimate assuming 80% capacity and grid connection, not a confirmed withdrawal. Counts power-plant water, not on-site cooling. Companies did not confirm the assumptions."
+  },
+  {
+    "headline": "4 data centers are coming to this drought-prone Texas county. How much water will they need?",
+    "outlet": "Daily Kos",
+    "url": "https://www.dailykos.com/stories/2026/12/19/800144200/stateandlocal/4-data-centers-are-coming-to-this-drought-prone-texas-county-how-much-water-will-they-need/",
+    "where": "Daily Kos",
+    "dateSeen": "2026-12-26",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Four planned data centers in a drought-prone Texas county could use about 25 million gallons of water a day for power generation.",
+    "notes": "published 2026-12-19 (page date read via WebFetch); republication of a Texas Tribune story by Alejandra Martinez and Alex Ford; HARC calculator estimate, not a confirmed withdrawal figure; same story logged from Inside Climate News, KSAT and Texas Tribune"
+  },
+  {
+    "headline": "Four data centers are coming to this drought-prone Texas county. How much water will they need?",
+    "outlet": "KSAT",
+    "url": "https://www.ksat.com/news/texas/2026/12/17/four-data-centers-are-coming-to-this-drought-prone-texas-county-how-much-water-will-they-need/",
+    "where": "KSAT",
+    "dateSeen": "2026-12-26",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Four planned data centers in a drought-prone Texas county could use about 25 million gallons of water a day for power generation.",
+    "notes": "published 2026-12-17 (page date read via WebFetch); republication of a Texas Tribune story by Alejandra Martinez and Alex Ford; HARC calculator estimate assuming 80% capacity and grid connection, not a confirmed withdrawal figure"
+  },
+  {
+    "headline": "Powering 4 planned Texas data centers could use 25 million gallons of water a day",
+    "outlet": "Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/powering-4-planned-texas-data-062600002.html",
+    "where": "Yahoo News",
+    "dateSeen": "2026-12-26",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Four planned data centers in a drought-prone Texas county could use about 25 million gallons of water a day for power generation.",
+    "notes": "published 2026-12-23 on Yahoo (page date read via WebFetch); republished from The Cool Down, reporting the Texas Tribune figures dated 2026-12-17; HARC calculator estimate, not a confirmed withdrawal figure"
+  },
+  {
+    "headline": "Educational AI chatbots were supposed to make teens smarter. Turns out it's the opposite",
+    "outlet": "Yahoo News",
+    "url": "https://www.yahoo.com/news/science/articles/educational-ai-chatbots-were-supposed-180158120.html",
+    "where": "Yahoo News",
+    "dateSeen": "2026-12-26",
+    "claimId": "ai-chatbots-lower-teen-cognition",
+    "claim": "Teens who use educational AI chatbots score lower on cognitive tests than teens who do not.",
+    "notes": "published 2026-12-22 on Yahoo (page date read via WebFetch); reports BMC Medicine study led by Jason M. Nagata (UCSF) using ABCD Study data, about 780 adolescents; about 9 points lower on overall cognitive index; correlational, and the article says the study does not establish that AI makes teens less intelligent"
+  },
+  {
+    "headline": "AI cited in 142,393 US job cuts in 2026, up 160% from a year earlier",
+    "outlet": "Unusual Whales",
+    "url": "https://unusualwhales.com/news/ai-cited-job-cuts-challenger-report-2026-12-24",
+    "where": "Unusual Whales",
+    "dateSeen": "2026-12-26",
+    "claimId": "ai-cited-job-cuts-challenger-2026",
+    "claim": "Employers cited AI for 142,393 announced US job cuts in 2026 through November, about 21% of announced cuts.",
+    "notes": "published 2026-12-24 (page date read via WebFetch); figures from Challenger, Gray & Christmas, which counts the reasons employers give, not verified causes; announced cuts do not always become job losses; total announced cuts fell 41% year over year"
+  },
+  {
+    "headline": "AI Slashes Entry-Level Jobs: Young US Workers 19% Below Trend",
+    "outlet": "Reuters (via The Neural Feed)",
+    "url": "https://theneuralfeed.com/article/ai-slashes-entry-level-jobs-young-us-workers-19-below-trend/WBn7cIXl",
+    "where": "The Neural Feed",
+    "dateSeen": "2026-12-26",
+    "claimId": "ai-entry-level-jobs-young-workers-stanford",
+    "claim": "Young workers in AI-exposed occupations are employed about 19% less than they would be if they had kept pace with less AI-exposed jobs.",
+    "notes": "page dated 2026-12-20, attributed to Reuters (linked Reuters URL dated 2026-12-19; date read via WebFetch); Stanford study covering Nov 2022 to June 2026; the authors say the data does not prove AI is causing the slowdown; some economists argue AI will create as many jobs as it displaces"
+  }
+]
