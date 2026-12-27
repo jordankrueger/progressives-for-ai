@@ -1,0 +1,52 @@
+[
+  {
+    "headline": "Data center expansion puts pressure on water supplies in drought-hit Texas",
+    "outlet": "Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/data-center-expansion-puts-pressure-194000058.html",
+    "where": "Yahoo News",
+    "dateSeen": "2026-12-27",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Four planned data centers in a drought-prone Texas county could use about 25 million gallons of water a day for power generation.",
+    "notes": "published 2026-12-20 on Yahoo (page read via WebFetch); originally published by When In Your State; HARC estimate for power generation if the projects connect to the Texas grid, not a confirmed withdrawal"
+  },
+  {
+    "headline": "Analysis Warns of 'Enormous Amount of Pollution' as AI Data Center Boom Leads to More Gas-Fired Plants",
+    "outlet": "Common Dreams",
+    "url": "https://www.commondreams.org/news/natural-gas-data-centers",
+    "where": "Common Dreams",
+    "dateSeen": "2026-12-27",
+    "claimId": "data-centers-gas-plants-emissions",
+    "claim": "At least 130 gas-fired plants planned to power US data centers could emit up to 864 million tons of greenhouse gases a year, and about 209,000 tons of criteria air pollutants.",
+    "notes": "published 2026-12-16 (page read via WebFetch); report by the Environmental Integrity Project, an advocacy group (interested party); figures are maximum potential emissions from proposed plants, not measurements"
+  },
+  {
+    "headline": "More AI data center pollution concerns: report warns 130 American gas plants could rival entire 2024 emissions from Canada",
+    "outlet": "Wilson's Media",
+    "url": "https://www.wilsonsmedia.com/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada-2/",
+    "where": "Wilson's Media",
+    "dateSeen": "2026-12-27",
+    "claimId": "data-centers-gas-plants-emissions",
+    "claim": "At least 130 gas-fired plants planned to power US data centers could emit up to 864 million tons of greenhouse gases a year, and about 209,000 tons of criteria air pollutants.",
+    "notes": "published 2026-12-25 on Wilson's Media (page read via WebFetch); republished from TechRadar, which credits Grist; analysis by the Environmental Integrity Project, an advocacy group (interested party); maximum potential emissions, not measurements"
+  },
+  {
+    "headline": "BNEF Report Says AI Data Centers May Stall US Emissions Cuts",
+    "outlet": "Let's Data Science",
+    "url": "https://letsdatascience.com/news/bnef-report-says-ai-data-centers-may-stall-us-emissions-cuts-94cb777b",
+    "where": "Let's Data Science",
+    "dateSeen": "2026-12-27",
+    "claimId": "ai-data-centers-stall-us-emissions-cuts",
+    "claim": "AI data center buildout, supplied mostly by gas-fired plants, will keep US carbon dioxide emissions at current levels through 2035.",
+    "notes": "published 2026-12-22 (page read via WebFetch); reports a BloombergNEF report published 2026-12-21; forecast, not a measurement; BNEF's estimate is about half the Environmental Integrity Project full-build figure because some projects may not be built; secondary aggregator, Bloomberg original not readable (403)"
+  },
+  {
+    "headline": "Meta employees acknowledged AI models could drive traffic away from publishers, lawsuit reveals",
+    "outlet": "AIToolly",
+    "url": "https://www.aitoolly.com/ai-news/article/2026-12-25-meta-employees-acknowledged-ai-models-could-drive-traffic-away-from-publishers-lawsuit-reveals",
+    "where": "AIToolly",
+    "dateSeen": "2026-12-27",
+    "claimId": "ai-copyright-meta-publisher-traffic",
+    "claim": "Meta's AI models were trained on publisher content, and Meta employees discussed how those models could draw readers away from the publishers' sites, according to an unredacted copyright filing.",
+    "notes": "published 2026-12-24 per The Verge, which the aggregator credits (page read via WebFetch); aggregator dated 2026-12-25; allegations in a copyright suit by Entrepreneur Media, not adjudicated; plaintiff is a publisher with a financial interest in the outcome; secondhand report"
+  }
+]
