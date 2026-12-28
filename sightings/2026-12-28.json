@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "Teens who use AI characters encounter harmful storylines, survey finds",
+    "outlet": "The Kyunghyang Shinmun",
+    "url": "https://www.khan.co.kr/en/article/202612160640077/",
+    "where": "The Kyunghyang Shinmun",
+    "dateSeen": "2026-12-28",
+    "claimId": "ai-character-chats-harmful-storylines-teens",
+    "claim": "Most users of AI character chatbots encountered harmful storylines, including sexual content and self-harm, and 77% of surveyed 14-18 year olds did too.",
+    "notes": "published 2026-12-16 (page read via WebFetch); survey by Acorn Labs, an IT agency, of 551 users aged 14-49 on zeta and Crack, fielded November 2026; self-reported, not independently verified; 119 teens in sample; 71% of those who met such storylines said the AI started it or steered it equally; the company's own survey, so treat as an interested party"
+  },
+  {
+    "headline": "Planned gas plants for AI data centers could emit up to 864 million tons of greenhouse gases a year",
+    "outlet": "Environmental Integrity Project",
+    "url": "https://www.environmentalintegrity.org/news/ai-boom-drives-76-increase-in-proposed-gas-power-plants-for-data-centers-since-april/",
+    "where": "Environmental Integrity Project",
+    "dateSeen": "2026-12-28",
+    "claimId": "data-centers-gas-plants-emissions",
+    "claim": "At least 130 gas-fired plants proposed to power US data centers could emit up to 864 million tons of greenhouse gases and 209,000 tons of criteria air pollutants a year.",
+    "notes": "published 2026-12-16 (page read via WebFetch); advocacy group's own report (interested party); figures are maximum potential emissions from proposed plants, not measurements; count rose from 74 plants in April"
+  }
+]
