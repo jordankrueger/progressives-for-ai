@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "US AI data centers are lining up 130 new gas power plants — enough to match Canada's entire 2024 greenhouse gas emissions",
+    "outlet": "TechRadar",
+    "url": "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada",
+    "where": "TechRadar",
+    "dateSeen": "2026-12-29",
+    "claimId": "data-centers-gas-plants-emissions",
+    "claim": "At least 130 gas-fired plants planned to power US data centers could emit up to 864 million tons of greenhouse gases a year, and about 209,000 tons of criteria air pollutants.",
+    "notes": "published 2026-12-25 (page read via WebFetch); same Environmental Integrity Project report as the other rows; EIP is a nonprofit watchdog (interested party); full-capacity scenario, not a measurement"
+  },
+  {
+    "headline": "New Gas Power Plants for US AI Data Centers Could Match Germany's Annual Emissions",
+    "outlet": "Science Times",
+    "url": "https://www.sciencetimes.com/articles/63072/20261217/new-gas-power-plants-us-ai-data-centers-could-match-germanys-annual-emissions.htm",
+    "where": "Science Times",
+    "dateSeen": "2026-12-29",
+    "claimId": "data-centers-gas-plants-emissions",
+    "claim": "At least 130 gas-fired plants planned to power US data centers could emit up to 864 million tons of greenhouse gases a year, and about 209,000 tons of criteria air pollutants.",
+    "notes": "published 2026-12-17 (page read via WebFetch); same Environmental Integrity Project report as the other rows; EIP is a nonprofit watchdog (interested party); full-capacity scenario, not a measurement"
+  },
+  {
+    "headline": "More Like the Dotcom Bubble than the GFC: Fitch & SIFMA Warn on the AI Investment Boom",
+    "outlet": "Wolf Street",
+    "url": "https://wolfstreet.com/2026/12/21/more-like-the-dotcom-bubble-than-the-gfc-fitch-sifma-warn-on-the-ai-investment-boom/",
+    "where": "Wolf Street",
+    "dateSeen": "2026-12-29",
+    "claimId": "ai-investment-bubble-dotcom-risk",
+    "claim": "The AI infrastructure buildout resembles the dotcom bubble and poses more risk to equity valuations than to the banking system, with rising contagion risk.",
+    "notes": "published 2026-12-21 (page read via WebFetch); warning and survey-based opinion, not a measured outcome; the harm claimed is financial risk, not realized losses; Wolf Street is a commentary site summarizing Fitch and SIFMA material"
+  }
+]
