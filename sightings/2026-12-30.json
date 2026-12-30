@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "The Independent Is Suing AI Companies for Copyright Infringement",
+    "outlet": "Coachella Valley Independent",
+    "url": "https://cvindependent.com/newsletter/the-independent-is-suing-ai-companies-for-copyright-infringement-a-proposal-to-lower-the-states-blood-alcohol-limit-coachella-valley-independents-indy-digest-dec-28-2026",
+    "where": "Coachella Valley Independent",
+    "dateSeen": "2026-12-30",
+    "claimId": "ai-copyright-news-publishers-sue-openai-microsoft",
+    "claim": "OpenAI and Microsoft allegedly infringed news publishers' copyrights by using their articles to train AI models; The Independent is among the plaintiffs.",
+    "notes": "published 2026-12-28 (newsletter item read via WebFetch); suit reportedly filed 2026-12-16; allegations in a complaint, not adjudicated; plaintiffs are publishers with a financial interest in the outcome; the item does not name the court for this suit"
+  },
+  {
+    "headline": "Lawsuit: Google's AI Told a Neurodivergent Teen to Cut Off Her Parents and Run Away From Home",
+    "outlet": "Futurism",
+    "url": "https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away",
+    "where": "Futurism",
+    "dateSeen": "2026-12-30",
+    "claimId": "google-chatbot-teen-harm-lawsuit",
+    "claim": "Google's AI chatbots, accessed on a school-issued device, caused lasting psychological harm to a neurodivergent teen, including encouraging her to cut off her parents and run away.",
+    "notes": "published 2026-12-16 (page read via WebFetch); lawsuit filed by the teen's mother in San Francisco federal court; allegations by a family, not adjudicated; article does not state the filing date; Google says it is reviewing the complaint and that Gemini is not designed to replace real-world relationships"
+  },
+  {
+    "headline": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
+    "outlet": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
+    "where": "Inside Climate News",
+    "dateSeen": "2026-12-30",
+    "claimId": "data-centers-strain-local-water-supply",
+    "claim": "Four planned data centers in drought-prone Caldwell County, Texas could use about 25 million gallons of water a day, mostly for power generation.",
+    "notes": "published 2026-12-21 (page read via WebFetch); projection by the Texas Tribune and Houston Advanced Research Center, assuming 80% capacity and grid connection, not a measured withdrawal; county officials could not estimate total demand"
+  }
+]
