@@ -1,0 +1,32 @@
+[
+  {
+    "headline": "Big Tech Energy Emissions Jump 20% in 2025 Amid Rising AI Power Demand",
+    "outlet": "FinScans",
+    "url": "https://finscans.com/news/2026/12/22/big-tech-energy-emissions-jump-20-in-2025-amid-rising-ai",
+    "where": "FinScans",
+    "dateSeen": "2026-12-31",
+    "claimId": "big-tech-energy-emissions-rise-2025-ai-demand",
+    "claim": "Energy emissions at Amazon, Google, Meta and Microsoft rose about 20% in 2025 as data centers running on gas-fired power and delayed coal retirements met AI demand.",
+    "notes": "published 2026-12-22 (page read via WebFetch); based on a Financial Times analysis of company disclosures filed mid-2026, unadjusted figures; the page links to the oilprice.com article as its original source; Google up 37% year over year; company-disclosure figures, not an attribution study"
+  },
+  {
+    "headline": "Big Tech Emissions Soar on Growing AI Demand",
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Big-Tech-Emissions-Soar-on-Growing-AI-Demand.html",
+    "where": "OilPrice.com",
+    "dateSeen": "2026-12-31",
+    "claimId": "big-tech-energy-emissions-rise-2025-ai-demand",
+    "claim": "Energy emissions at Amazon, Google, Meta and Microsoft rose about 20% in 2025 as data centers running on gas-fired power and delayed coal retirements met AI demand.",
+    "notes": "published 2026-12-22 (page read via WebFetch); attributes figures to a Financial Times analysis of corporate disclosures filed June to November 2026; unadjusted totals (adjusted figures are much lower, per the article); company-disclosure figures, not an attribution study"
+  },
+  {
+    "headline": "Nearly half of workers have been forced to take on former colleagues' duties after AI-linked layoffs",
+    "outlet": "TechRadar",
+    "url": "https://www.techradar.com/pro/nearly-half-of-workers-have-been-forced-to-take-on-former-colleagues-duties-after-ai-linked-layoffs",
+    "where": "TechRadar",
+    "dateSeen": "2026-12-31",
+    "claimId": "ai-layoffs-workers-absorb-colleagues-duties",
+    "claim": "After AI-linked layoffs, 41% of surveyed workers have permanently taken on duties previously handled by laid-off colleagues.",
+    "notes": "published 2026-12-29 (page read via WebFetch); JobAssist survey of over 3,000 employees in the UK, US, Canada and Australia; survey fieldwork dates not stated; headline rounds 41% to 'nearly half'; some respondents reported no extra pay; the survey sponsor's interest is not stated"
+  }
+]
