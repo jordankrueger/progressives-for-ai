@@ -1,0 +1,12 @@
+[
+  {
+    "headline": "Newsweek Files First U.S. Publisher Class-Action Over AI Training Copyrights",
+    "outlet": "World Today Journal",
+    "url": "https://world-today-journal.com/newsweek-files-first-publisher-class-action-training-copyrights/",
+    "where": "World Today Journal",
+    "dateSeen": "2027-01-01",
+    "claimId": "newsweek-sues-openai-training",
+    "claim": "OpenAI copied tens of thousands of copyrighted news articles without permission or payment to train its models, according to a proposed class action by Newsweek.",
+    "notes": "published 2026-12-22 (page read via WebFetch); complaint filed in the Southern District of New York; allegations in a complaint, not adjudicated; plaintiff is a publisher with a financial interest in the outcome; class certification not yet ruled on"
+  }
+]
