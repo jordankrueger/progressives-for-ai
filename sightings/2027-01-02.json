@@ -1,0 +1,22 @@
+[
+  {
+    "headline": "'I'm just scared': A Virginia family's power payment is up $91 a month as data centers strain the grid",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays/",
+    "where": "Fortune",
+    "dateSeen": "2027-01-02",
+    "claimId": "data-centers-raise-household-power-bills",
+    "claim": "Data centers are a major driver of rising household electricity bills, most of all in capacity-constrained grids such as PJM, where they have pushed up capacity prices.",
+    "notes": "published 2027-01-01 (page read via WebFetch); Fortune's own analysis of EIA, BLS and Census data plus one family's billing records; article says the family's $91 increase cannot be tied directly to data centers and that data centers are not the sole cause (weather, aging grid, utility spending); tech company pledges to cover their costs are company statements; figures from PJM's market monitor, IEEFA, LBNL and a 2026 Environmental Research Letters study"
+  },
+  {
+    "headline": "Data-centre boom is pushing up household power bills, Fortune analysis finds",
+    "outlet": "NewsLantern",
+    "url": "https://newslantern.com/news/32103/2027-01-01/data-centre-boom-is-pushing-up-household-power-bills-fortune-analysis",
+    "where": "NewsLantern",
+    "dateSeen": "2027-01-02",
+    "claimId": "data-centers-raise-household-power-bills",
+    "claim": "Data centers are a major driver of rising household electricity bills, most of all in capacity-constrained grids such as PJM, where they have pushed up capacity prices.",
+    "notes": "published 2027-01-01 by Fortune (NewsLantern edition dated 2027-01-02, read via WebFetch); based on a Fortune analysis of EIA data; cites US residential electricity prices up 45.5% from October 2019 to October 2026, which is the total price rise, not a data-center-only figure; article calls data centers a big but not sole factor"
+  }
+]
